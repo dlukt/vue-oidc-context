@@ -18,8 +18,7 @@ const currentUrl = window.location.href;
   <p>
     Auth params in current URL: <code>{{ authParamsPresent }}</code>
     <span class="hint"
-      >(URL: <code>{{ currentUrl }}</code
-      >)</span
+      >(URL: <code>{{ currentUrl }}</code>)</span
     >
   </p>
   <p>

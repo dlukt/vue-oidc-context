@@ -85,8 +85,8 @@ async function checkSession() {
   <h2>Tokens &amp; silent renew</h2>
   <p v-if="user">
     <code>{{ user.token_type }}</code> token, scopes
-    <code>{{ user.scopes.join(" ") }}</code
-    >, expires in <strong>{{ expiresIn }}s</strong>
+    <code>{{ user.scopes.join(" ") }}</code>, expires in
+    <strong>{{ expiresIn }}s</strong>
   </p>
   <p>
     <button @click="renewNow">Renew now (signinSilent)</button>

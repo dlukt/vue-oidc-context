@@ -35,7 +35,7 @@ describe("OidcAuthOptions is settings XOR userManager (SPEC §4.1)", () => {
       authority: "https://idp.example.com",
       client_id: "spa",
       redirect_uri: "https://app.example.com/",
-      onSigninCallback: (user: User | undefined) => void user,
+      onSigninCallback: (_user: User | undefined) => {},
       skipSigninCallback: false,
       matchSignoutCallback: (settings: UserManagerSettings) =>
         settings.post_logout_redirect_uri === window.location.href,

@@ -12,8 +12,7 @@ const route = useRoute();
     Guarded by <code>createAuthGuard</code> +
     <code>meta.requiresAuth</code> (SPEC §4.5). You only see this while
     authenticated — hello
-    <strong>{{ user?.profile.name ?? user?.profile.sub }}</strong
-    >.
+    <strong>{{ user?.profile.name ?? user?.profile.sub }}</strong>.
   </p>
   <p>
     Current fullPath: <code>{{ route.fullPath }}</code>

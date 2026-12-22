@@ -1,5 +1,11 @@
 # @dlukt/vue-oidc-context
 
+## 0.1.4
+
+### Patch Changes
+
+- Upgrade VitePress and development tools. Raise the minimum versions of Vite, glob, and minimatch to address security advisories in the playground and test tooling. The library's runtime API is unchanged.
+
 ## 0.1.3
 
 ### Patch Changes

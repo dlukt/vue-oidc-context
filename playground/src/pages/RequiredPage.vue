@@ -19,8 +19,7 @@ const signinArgs = { state: { returnTo: route.fullPath } };
   <AuthenticationRequired :signin-args="signinArgs">
     <p>
       Members only — hello
-      <strong>{{ user?.profile.name ?? user?.profile.sub }}</strong
-      >.
+      <strong>{{ user?.profile.name ?? user?.profile.sub }}</strong>.
     </p>
     <template #redirecting>
       <p>Redirecting to sign-in…</p>
